@@ -1,0 +1,8 @@
+ID,Name,Age,Department,City,Salary,Experience,Email,Status,Rating
+1,Alice,24,Sales,Chennai,45000,2,alice@example.com,Active,4.2
+2,Bob,30,IT,Mumbai,60000,5,bob@example.com,Active,4.8
+3,Charlie,28,HR,Delhi,52000,3,charlie@example.com,Inactive,3.9
+4,Diana,35,Finance,Bengaluru,75000,8,diana@example.com,Active,4.7
+5,Ethan,22,Marketing,Hyderabad,48000,1,ethan@example.com,Active,4.1
+6,Fiona,27,IT,Pune,62000,4,fiona@example.com,Inactive,4.5
+7,George,31,Operations,Kolkata,58000,6,george@example.com,Active,4.3
